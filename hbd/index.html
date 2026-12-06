@@ -152,8 +152,10 @@
     background-image:linear-gradient(90deg,transparent 46px,#e7b9b4 46px 47px,transparent 47px),
       repeating-linear-gradient(transparent 0 21px,#e5ddc6 21px 22px)}
   .essay-head{position:absolute;left:62px;top:14px;font:400 34px/1 'Sacramento',cursive;color:#a8282e}
-  .essay-body{position:absolute;left:62px;right:28px;top:58px;bottom:44px;overflow:hidden;
-    font-size:13px;line-height:1.7;color:var(--ink);white-space:pre-line;text-indent:2em}
+  /* บรรทัดสูง 22px เท่าเส้นกระดาษ (เส้นอยู่ที่ y = 21, 43, 65, 87 ...) ตัวหนังสือเลยนั่งบนเส้นพอดี */
+  .essay-body{position:absolute;left:62px;right:28px;top:66px;bottom:20px;overflow:hidden;
+    font-size:13px;line-height:22px;color:var(--ink);white-space:pre-line;text-indent:2em}
+  .essay-body p{margin:0;text-indent:2em}
   .essay-sign{position:absolute;right:30px;bottom:12px;font:400 26px/1 'Sacramento',cursive;color:#a8746a}
 
   /* ---------- tap hearts & stars ---------- */
@@ -306,7 +308,7 @@
   </div></div>
   <div class="page"><div class="inner">
     <div class="essay-page"></div>
-    <div class="essay-body" id="essayBody2" style="top:22px;text-indent:0"></div>
+    <div class="essay-body" id="essayBody2" style="top:22px;bottom:42px;text-indent:0"></div>
     <div class="essay-sign" id="essaySign"></div>
   </div></div>
 
@@ -348,12 +350,11 @@ const CONFIG = {
 สุขสันต์วันเกิดนะไอ้อ้วน`,
   // ---- หน้า 14: เรียงความ (ขวาของหน้า 13) ----
   essayHead: "Dear you,",
+  // 1 บรรทัดในนี้ = 1 ย่อหน้า (ย่อหน้าใหม่จะเว้นหน้าให้เอง ไม่ต้องตัดบรรทัดเอง)
   essay: `ไม่รู้จะอวยพรอะไรให้เอ๊ยกลัวเธอซึ้งเกิน
-  สุขสันต์วันเกิดนะเด็กหญิงเอ่ยเอ๊ย ผมน่าจะมาไวไปเยอะเลย ขอโทษนะ พอดีผมต้องไป
-  ผ่าตัดข้อเท้าคับ เลยอยากมาอวยพรก่อนเพราะตัวผมคงจะเดินไม่ได้ กลัวจะหายไม่ทัน กลัวจะมาส่งของไม่ทันวันเกิดเอ๊ย
-  เลยรีบมาส่งและอวยพรให้ก่อน จริงๆใจนึงก็อยากจะมาอวยพรเอ่ยเอ๊ยเป็นคนแรกนั้นแหละ555
-  มีความสุขมากๆนะ สุขภาพร่างกายแข็งแรงนะ อย่าฝืนตัวเองให้มันมากนะ พักผ่อนบ้าง
-  ดื่มน้ำให้มันมากๆ อยากให้เธอเที่ยวให้สนุก กินให้อ่ร่อย จริงๆผมก็อยากบอกอะไรให้มันมากกว่านี้นะ แต่กลัวเอ่ยเอ๊ยเสียอารมณ์`,
+  สุขสันต์วันเกิดนะเด็กหญิงเอ่ยเอ๊ย ผมน่าจะมาไวไปเยอะเลย ขอโทษนะ พอดีผมต้องไปผ่าตัดข้อเท้าคับ เลยอยากมาอวยพรก่อนเพราะตัวผมคงจะเดินไม่ได้ กลัวจะหายไม่ทัน กลัวจะมาส่งของไม่ทันวันเกิดเอ๊ย เลยรีบมาส่งและอวยพรให้ก่อน จริงๆใจนึงก็อยากจะมาอวยพรเอ่ยเอ๊ยเป็นคนแรกนั้นแหละ555
+  มีความสุขมากๆนะ สุขภาพร่างกายแข็งแรงนะ อย่าฝืนตัวเองให้มันมากนะ พักผ่อนบ้าง ดื่มน้ำให้มันมากๆ อยากให้เธอเที่ยวให้สนุก กินให้อร่อย
+  จริงๆผมก็อยากบอกอะไรให้มันมากกว่านี้นะ แต่กลัวเอ่ยเอ๊ยเสียอารมณ์`,
   // ---- หน้า 17: เรียงความต่อ (ขวาของหน้า 16) ----
   essay2: ` เอาเป็นว่าผมอยากให้เอ่ยเอ๊ยยิ้มเยอะๆนะ มีปัญหาอะไรบอกผมได้ทุกเรื่องนะไม่ว่าจะเรื่องเงินหรือปัญหาอะไรต่างๆ
   ที่ตัวเธอเองนั้นแบกรับไม่ไหวแล้วอยากให้มีคนมาแบกมันช่วย ชั้นไม่ได้หมายความว่าเธอไม่เก่งนะ เธออะเก่งอยู่แล้ว ที่ชั้นจะสื่อคือเมื่อไหร่ที่เธอเหนื่อยหรือไม่ไหว อยากให้เธอคิดถึงผมเป็นคนแรกนะ ผมแค่อยากช่วยเอ่ยเอ๊ย
@@ -415,11 +416,34 @@ document.fonts.ready.then(() => {
   // เรียงความหน้า 14 และหน้า 17: ใส่ข้อความแต่ละหน้า แล้วย่อตัวหนังสือให้พอดี (สองหน้าขนาดเท่ากัน)
   const clean = s => s.split('\n').map(x => x.trim()).join('\n');
   const b1 = $('#essayBody'), b2 = $('#essayBody2');
-  b1.textContent = clean(CONFIG.essay);
+  // หน้า 14: แต่ละบรรทัดใน CONFIG.essay เป็นย่อหน้า มีย่อหน้าเว้นหน้า
+  b1.textContent = '';
+  clean(CONFIG.essay).split('\n').filter(Boolean).forEach(t => {
+    const p = document.createElement('p'); p.textContent = t; b1.appendChild(p);
+  });
   b2.textContent = clean(CONFIG.essay2);
-  const fits = el => el.scrollHeight <= el.clientHeight;
-  for (let f = 14; f >= 8; f -= .5){
+  // หน้าในสมุดที่ยังไม่ได้เปิดถูกซ่อนอยู่ (วัดความสูงได้ 0) เลยวัดจากสำเนาที่วางไว้นอกจอแทน
+  const fits = el => {
+    const cs = getComputedStyle(el), c = el.cloneNode(true);
+    c.removeAttribute('id');
+    Object.assign(c.style, {
+      position: 'fixed', left: '-10000px', top: '0', right: 'auto', bottom: 'auto', visibility: 'hidden',
+      width: (PW - parseFloat(cs.left) - parseFloat(cs.right)) + 'px',
+      height: (PH - parseFloat(cs.top) - parseFloat(cs.bottom)) + 'px',
+      fontFamily: cs.fontFamily, color: cs.color
+    });
+    document.body.appendChild(c);
+    const ok = c.scrollHeight <= c.clientHeight + 1;
+    c.remove();
+    return ok;
+  };
+  // ลองให้บรรทัดตรงเส้นกระดาษ (22px) ก่อน ถ้ายังล้นค่อยบีบบรรทัดลง
+  const sizes = [];
+  for (let f = 14; f >= 10.5; f -= .5) sizes.push([f, 22]);
+  for (let f = 10; f >= 7; f -= .5) sizes.push([f, Math.round(f * 1.7)]);
+  for (const [f, lh] of sizes){
     b1.style.fontSize = b2.style.fontSize = f + 'px';
+    b1.style.lineHeight = b2.style.lineHeight = lh + 'px';
     if (fits(b1) && fits(b2)) break;
   }
 });
